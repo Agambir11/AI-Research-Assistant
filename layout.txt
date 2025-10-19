@@ -1,0 +1,13 @@
+ai-research-assistant/
+├─ app.py                  # Streamlit UI
+├─ agent.py                # Agent + tools + controller
+├─ rag_pipeline.py         # Ingest, index, retrieve, generate
+├─ data/                   # Your documents
+├─ index/                  # FAISS + metadata store
+├─ eval/
+│  ├─ build_qrels.py       # Create eval sets
+│  └─ run_ragas.py         # Faithfulness/answer correctness
+├─ tests/                  # pytest for loaders, retriever, agent loop
+├─ requirements.txt
+├─ .env.example
+└─ README.md

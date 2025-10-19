@@ -1,0 +1,2 @@
+LangChain is a powerful framework for building retrieval-augmented generation (RAG) systems.
+It connects LLMs with external data sources like documents, APIs, or databases.

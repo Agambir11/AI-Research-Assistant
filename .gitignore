@@ -1,0 +1,21 @@
+# virtual environment
+.venv/
+myenv/
+env/
+__pycache__/
+*.pyc
+
+# cache + build
+index/
+*.db
+*.log
+
+# environment secrets
+.env
+openai_api_key.txt
+
+# Streamlit cache
+.streamlit/
+
+# system files
+.DS_Store

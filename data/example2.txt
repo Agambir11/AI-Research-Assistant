@@ -1,0 +1,2 @@
+Retrieval-Augmented Generation (RAG) improves factual accuracy by grounding model responses
+in retrieved evidence from vector databases such as FAISS or Chroma.
